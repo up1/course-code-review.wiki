@@ -13,3 +13,4 @@ Welcome to the course-code-review wiki!
 * https://learn.microsoft.com/en-us/azure/devops/repos/git/merging?view=azure-devops&tabs=visual-studio-2022
 * https://devcom.com/tech-blog/12-code-review-best-practices-how-to-do-effective-code-reviews/
 * https://mtlynch.io/human-code-reviews-1/
+* https://phauer.com/2018/code-review-guidelines/
