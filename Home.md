@@ -14,3 +14,4 @@ Welcome to the course-code-review wiki!
 * https://devcom.com/tech-blog/12-code-review-best-practices-how-to-do-effective-code-reviews/
 * https://mtlynch.io/human-code-reviews-1/
 * https://phauer.com/2018/code-review-guidelines/
+* https://www.campingcoder.com/2018/03/git-merges-demystified/
