@@ -9,3 +9,5 @@ Welcome to the course-code-review wiki!
 * https://google.github.io/eng-practices/review/reviewer/
 * https://www.browserstack.com/guide/what-is-code-review
 * https://roadmap.sh/code-review
+* https://blog.pecar.me/the-code-review-bottleneck
+* https://learn.microsoft.com/en-us/azure/devops/repos/git/merging?view=azure-devops&tabs=visual-studio-2022
